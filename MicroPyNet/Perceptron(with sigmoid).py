@@ -9,7 +9,7 @@ class Perceptron:
 
     def __call__(self , x):
         out = sum([wi * xi for wi , xi in zip(self.w , x)] , self.b)
-        out = 1/(1 + math.exp(-out))
+        out = 1 / (1 + math.exp(- out))
         return out
 
 x = [1 , 2 , 3 , 4 , 5]
